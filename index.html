@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Manisha ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg1:#0f0c29; --bg2:#302b63; --bg3:#24243e;
+      --card: rgba(255,255,255,.10);
+      --border: rgba(255,255,255,.22);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.75);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100vh;
+      font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 20% 10%, rgba(255, 68, 147,.35), transparent 55%),
+        radial-gradient(900px 700px at 80% 30%, rgba(0, 219, 222,.25), transparent 60%),
+        linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+      overflow-x:hidden;
+      display:flex; align-items:center; justify-content:center;
+      padding:24px;
+    }
+    .stars::before{
+      content:"";
+      position:fixed; inset:0;
+      background-image:
+        radial-gradient(2px 2px at 20px 30px, rgba(255,255,255,.55), transparent 60%),
+        radial-gradient(1px 1px at 80px 120px, rgba(255,255,255,.55), transparent 60%),
+        radial-gradient(1px 1px at 220px 200px, rgba(255,255,255,.45), transparent 60%),
+        radial-gradient(2px 2px at 340px 90px, rgba(255,255,255,.4), transparent 60%),
+        radial-gradient(1px 1px at 520px 160px, rgba(255,255,255,.5), transparent 60%),
+        radial-gradient(1px 1px at 760px 260px, rgba(255,255,255,.35), transparent 60%);
+      opacity:.35;
+      animation: drift 14s linear infinite;
+      pointer-events:none;
+    }
+    @keyframes drift{ from{transform:translateY(0)} to{transform:translateY(40px)} }
+
+    .wrap{width:min(920px, 100%); position:relative}
+    .card{
+      background: var(--card);
+      border:1px solid var(--border);
+      border-radius:28px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+      overflow:hidden;
+    }
+    .top{ padding:30px 26px 18px; text-align:center; }
+    h1{
+      margin:0 0 10px;
+      font-family:"Great Vibes", cursive;
+      font-size: clamp(44px, 6vw, 74px);
+      letter-spacing: .5px;
+    }
+    p{margin:0; color:var(--muted); line-height:1.6}
+    .btnrow{ display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:18px; }
+    button{
+      border:0; padding:12px 18px; border-radius:14px;
+      cursor:pointer; font-weight:600; font-size:14px;
+      transition:.2s transform, .2s opacity;
+    }
+    button:hover{transform:translateY(-1px)}
+    .primary{background:#ff4d8d; color:white}
+    .ghost{ background:rgba(255,255,255,.12); color:rgba(255,255,255,.92); border:1px solid rgba(255,255,255,.18); }
+
+    .content{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap:18px;
+      padding: 0 22px 24px;
+    }
+    @media (max-width:760px){ .content{grid-template-columns:1fr} }
+
+    .panel{
+      background: rgba(0,0,0,.18);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:22px;
+      padding:18px;
+    }
+
+    .photo{
+      border-radius:18px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.18);
+      min-height: 340px;
+      background: rgba(255,255,255,.06);
+      display:flex; align-items:center; justify-content:center;
+    }
+    .photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+    .hidden{display:none}
+    .reveal{ animation: pop .55s ease forwards; transform: scale(.96); opacity: 0; }
+    @keyframes pop{ to{transform:scale(1); opacity:1} }
+
+    .heart{
+      position:fixed;
+      bottom:-20px;
+      font-size:16px;
+      opacity:.9;
+      animation: floatUp 4.6s ease-in forwards;
+      pointer-events:none;
+      filter: drop-shadow(0 6px 10px rgba(0,0,0,.35));
+    }
+    @keyframes floatUp{ to{transform:translateY(-110vh) translateX(30px); opacity:0} }
+
+    .msgTitle{ font-size:16px; font-weight:700; margin:0 0 10px; }
+    .big{
+      font-size: clamp(16px, 2.2vw, 18px);
+      color:rgba(255,255,255,.88);
+      line-height:1.85;
+      margin:0;
+      white-space:pre-wrap;
+    }
+    .sig{ margin-top:12px; color:rgba(255,255,255,.78); font-weight:600; }
+    .tiny{ margin-top:10px; font-size:12px; color:rgba(255,255,255,.62); }
+
+    input{
+      width:100%;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.16);
+      color:rgba(255,255,255,.92);
+      border-radius:14px;
+      padding:10px 12px;
+      outline:none;
+      font-family:inherit;
+    }
+    label{display:block; margin:10px 0 6px; color:rgba(255,255,255,.78); font-size:13px}
+  </style>
+</head>
+
+<body class="stars">
+  <div class="wrap">
+    <div class="card">
+
+      <div class="top">
+        <h1 id="headline">Manisha ❤️</h1>
+        <p id="subline">Click the button… I made something only for you.</p>
+
+        <div class="btnrow">
+          <button class="primary" id="openBtn">Open Surprise ✨</button>
+          <button class="ghost" id="copyBtn">Copy Share Link</button>
+        </div>
+
+        <p class="tiny">Tip: After hosting, send her the copied link. It will open with your message + photo.</p>
+      </div>
+
+      <div class="content">
+
+        <!-- Surprise panel -->
+        <div class="panel" id="leftPanel">
+          <div class="photo">
+            <!-- Put your image in same folder and name it photo.jpg -->
+            <img id="photoImg" src="photo.jpg" alt="Us ❤️" />
+          </div>
+
+          <div id="messageBox" class="hidden" style="margin-top:14px;">
+            <div class="msgTitle">My forever message for you 💌</div>
+            <p class="big" id="messageText"></p>
+            <div class="sig" id="signature"></div>
+          </div>
+        </div>
+
+        <!-- Controls panel -->
+        <div class="panel" id="rightPanel">
+          <div class="msgTitle">Quick personalize (optional)</div>
+
+          <label>Your name</label>
+          <input id="fromName" placeholder="Type your name (e.g., Amit)" />
+
+          <label>Message (you can edit)</label>
+          <input id="msgLine" />
+
+          <div class="btnrow" style="justify-content:flex-start; margin-top:14px;">
+            <button class="primary" id="updateBtn">Update Message</button>
+            <button class="ghost" id="hindiBtn">Hindi + Forever</button>
+          </div>
+
+          <p class="tiny">
+            If you don’t want editing, just ignore this box and use the page as-is.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const el = (id) => document.getElementById(id);
+    const qs = (k) => new URLSearchParams(location.search).get(k) || "";
+
+    function spawnHeart(){
+      const h = document.createElement("div");
+      h.className = "heart";
+      const hearts = ["💖","💘","💝","❤️","🌹","✨","🥰"];
+      h.textContent = hearts[Math.floor(Math.random()*hearts.length)];
+      h.style.left = Math.random()*100 + "vw";
+      h.style.fontSize = (14 + Math.random()*18) + "px";
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 4800);
+    }
+
+    function startHearts(){
+      for(let i=0;i<6;i++) setTimeout(spawnHeart, i*240);
+      if(window.__heartTimer) clearInterval(window.__heartTimer);
+      window.__heartTimer = setInterval(spawnHeart, 650);
+      setTimeout(()=> clearInterval(window.__heartTimer), 6500);
+    }
+
+    // Default message (Forever + Hindi)
+    const defaultMsg =
+`Manisha, you are my favorite person, my calm, and my happiest thought.
+
+तुम मेरी दुआओं का सबसे खूबसूरत जवाब हो।
+मैं वादा करता हूँ—आज, कल और हमेशा… सिर्फ तुम्हारा रहूँगा। ❤️
+
+Will you be my forever? 💍`;
+
+    function setMessage(msg, from){
+      el("messageText").textContent = msg;
+      el("signature").textContent = from ? `— ${from}` : "— Yours, always";
+      el("messageBox").classList.remove("hidden");
+
+      // animate panels
+      [el("leftPanel"), el("rightPanel"), el("messageBox")].forEach(p=>{
+        p.classList.remove("reveal"); void p.offsetWidth; p.classList.add("reveal");
+      });
+      startHearts();
+    }
+
+    function buildShareLink(){
+      const base = location.origin + location.pathname;
+      const params = new URLSearchParams();
+      const from = el("fromName").value.trim();
+      const msg = el("msgLine").value.trim();
+      if(from) params.set("from", from);
+      if(msg) params.set("msg", msg);
+      return params.toString() ? `${base}?${params.toString()}` : base;
+    }
+
+    async function copyText(text){
+      try{
+        await navigator.clipboard.writeText(text);
+        alert("Link copied! Now send it to Manisha ❤️");
+      }catch{
+        prompt("Copy this link:", text);
+      }
+    }
+
+    // Apply URL params (so link can carry your custom message)
+    const fromQ = decodeURIComponent(qs("from"));
+    const msgQ  = decodeURIComponent(qs("msg"));
+    if(fromQ) el("fromName").value = fromQ;
+    el("msgLine").value = msgQ || defaultMsg;
+
+    // Buttons
+    el("openBtn").addEventListener("click", () => {
+      el("headline").textContent = "Manisha ❤️";
+      el("subline").textContent = "This is my heart… in one page.";
+      setMessage(el("msgLine").value.trim() || defaultMsg, el("fromName").value.trim());
+    });
+
+    el("updateBtn").addEventListener("click", () => {
+      setMessage(el("msgLine").value.trim() || defaultMsg, el("fromName").value.trim());
+    });
+
+    el("hindiBtn").addEventListener("click", () => {
+      el("msgLine").value = defaultMsg;
+      setMessage(defaultMsg, el("fromName").value.trim());
+    });
+
+    el("copyBtn").addEventListener("click", () => {
+      copyText(buildShareLink());
+    });
+  </script>
+</body>
+</html>
